@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+                                            /* CREATE ELEMENT  */
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: lightgreen;
+    border: none;
+    position: relative;
+    z-index: 9;
+
+}
+ 
+
+                                            /* ATTRIBUTE  */
+/* body{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+img{
+    height: 400px;
+    width: 300px;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 16px;
+    border: none;
+background-color: lightgreen;    
+}
+button:active{
+    scale: 0.96;
+}
+img{
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 10px 12px 10px grey;
+} */

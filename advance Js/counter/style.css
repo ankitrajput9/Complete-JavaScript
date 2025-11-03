@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#card{
+    text-align: center;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #4b2727;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+button:active{
+    scale: 0.98;
+}

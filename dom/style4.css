@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+
+}
+button{
+    background: #2aa2aa;
+    padding: 10px 20px;
+    font-size: 20px;
+ position: absolute;
+ border-radius: 6px;
+ border: none;
+} */
+
+body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    background-image: url(./img/IPL.jpeg);
+ /* background-repeat: no-repeat;  */
+background-position: center;
+background-size: contain; 
+
+}
+#ran{
+    padding: 40px 80px;
+    background-color: rgb(41, 14, 92);
+    border-radius: 7px;
+    height: 120px;
+    width: 240px;
+    font-weight: 900;
+    font-size: 35px;
+    margin-top: 20px;
+}
+button{
+margin-top: 20px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(39, 114, 104);
+    font-weight: 700;
+    font-size: 16px;
+}
+button:active{
+    scale: 0.95;
+}
+#who{
+    font-size: 70px;
+    font-weight: 900;
+
+}
+#user{
+    margin-top: 20px;
+    font-weight:600;
+    font-size: 24px;
+    padding: 4px 30px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+}
+
+#Achiv{
+      font-weight: 500;
+    font-size: 20px;
+    background-color: rgb(231, 101, 101);
+    padding: 2px 30px ;
+    border-radius: 12px;
+      
+}

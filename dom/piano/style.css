@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+/* #piano {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #222;
+    text-align: center;
+} */
+/* h1{
+    height: 150px;
+    width: 60px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 2em;
+    padding: 10px 20px;
+    background-color: grey;
+    border-radius: 10px;
+    cursor: pointer;
+
+} */

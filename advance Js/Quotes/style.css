@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+}
+.card{
+    height: 250px;
+    width: 600px;
+    background-color: #08243a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 10px;
+}
+#allquotes{
+    text-align: center;
+}
+.quotes{
+    font-size: 22px;
+    color: white;
+}
+#author{
+    font-size: 19px;
+    color: white;
+}
+button{
+    position: sticky;
+padding: 10px 20px ;
+border-radius: 16px;
+border: none;
+background-color: #ffbc90;
+color: white;
+font-weight: 700;
+}
+button:active{
+    scale: 0.9;
+}

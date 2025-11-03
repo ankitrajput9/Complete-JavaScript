@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+#box{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-color: rgb(219, 211, 211);
+    gap: 25px;
+    padding: 28px;
+    flex-wrap: wrap;
+    
+}
+.card{
+    height: 450px;
+    width: 300px;
+    background-color: rgba(177, 182, 204, 0.377);
+    box-shadow: 3px 7px 15px rgb(63, 85, 92);
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* gap: 40px; */
+    line-height: 30px;
+}
+.card:hover{
+    scale: 1.05 ;
+transition: all ease-out 0.4s;
+}
+.card:active{
+    scale: 1.1 ;
+}
+.card h1{
+color: white;
+padding: 14px;
+
+}
+.card h3{
+font-size: 25px;
+color: rgb(147, 184, 216);
+}
+.card p{
+font-weight: 600;
+color: rgb(141, 126, 106);
+}
+img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}

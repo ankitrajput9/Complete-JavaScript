@@ -1,0 +1,66 @@
+@font-face {
+    font-family:"Roboto" ;
+    src: url(../dom/Roboto-VariableFont_wdth\,wght.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: #c09e9eab;
+}
+
+#nav{
+    height: 100px;
+    width: 100%;
+    color: rgba(97, 96, 96, 0.582);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 22px;
+    font-weight: 800;
+    padding: 20px;
+  
+}
+#logo{
+    text-align: center;
+font-family: Roboto;
+line-height: 40px;
+font-size: 18px;
+}
+#resume button{
+    padding: 14px 18px;
+    border-radius: 50px;
+    border: none;
+   background-color: #1c928c;
+   color: #fff;
+   font-size: 14px;
+   font-weight: 600;
+}
+#Main{
+    height: 100%;
+    width: 100%;
+text-align: center;
+padding: 20px;
+font-size: 23px;
+font-family: Roboto;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+#Main h1{
+    font-weight: 800;
+    color: #fff;
+}
+#Main #card{
+    height: 73%;
+    width: 70%;
+    background-color: grey;
+    margin-top: 20px;
+}

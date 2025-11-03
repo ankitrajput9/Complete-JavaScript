@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Piano</title>
+</head>
+<body>
+  <h2>🎹 Press A S D F J K L ; to play piano notes</h2>
+
+  <script>
+    // Map keys to piano note files
+    const pianoKeys = {
+      "a": "sound/c6.mp3",  // put your piano audio files in "sounds" folder
+      "s": "soun/d6.mp3",
+      "d": "sound/do.mp3",
+      "f": "sound/f6.mp3",
+      "j": "sound/fa.mp3",
+      "k": "sound/re.mp3",
+      "l": "sound/si.mp3",
+      ";": "sound/sol.mp3"
+    };
+
+    // Play audio function
+    function playPiano(note) {
+      const audio = new Audio(note);
+      audio.currentTime = 0; // restart if already playing
+      audio.play();
+    }
+
+    // Listen for key presses
+    document.addEventListener("keydown", (e) => {
+      const key = e.key.toLowerCase();
+      if (pianoKeys[key]) {
+        playPiano(pianoKeys[key]);
+      }
+    });
+  </script>
+</body>
+</html>

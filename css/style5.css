@@ -1,0 +1,39 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#btn {
+  margin: 40px 80px;
+  padding: 10px 30px;
+  border: 1px solid black;
+  border-radius: 50px;
+  background: transparent;
+  color: rgb(58, 21, 21);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#second-btn{
+     margin: 40px 80px;
+  padding: 10px 30px;
+  border: 1px solid rgb(58, 21, 21);
+  border-radius: 50px;
+  background: transparent;
+  color: rgb(58, 21, 21);
+  font-size: 15px;
+  font-weight: 600;
+
+}
+#second-btn:hover{
+    background-color: rgb(58, 19, 19);
+    border: none;
+    color: beige;
+}

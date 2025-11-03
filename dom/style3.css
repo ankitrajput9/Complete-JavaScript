@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1{
+    background-color: rgb(1,49,77);
+    padding: 20px 80px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(87, 86, 86);
+    border-radius: 20px;
+    margin: 20px;
+    font-size: 35px;
+    text-align: center;
+    line-height: 200px;
+
+   
+}
+
+
+button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: lightgreen;
+    border: none;
+}
+
+button:active{
+    scale: 0.95;
+}

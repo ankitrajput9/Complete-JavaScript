@@ -1,0 +1,197 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+html,body{
+    width:100%;
+    height:100%;
+}
+
+.header{
+    font-family: playwrite AU QLD, sans-serif;
+      display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(12, 9, 9);
+  padding: 20px;
+
+}
+ #logo{
+    font-family: playwrite AU QLD, sans-serif;
+        font-size: 1.5rem;
+        font-weight: bold;
+        /* margin-left: 20px; */
+        /* padding: 20px; */
+          
+       
+    }
+
+.nav ul{
+    display: flex;
+    list-style: none;
+}
+.nav ul  li {
+    padding: 12px;
+    margin-left: 40px;
+}
+.nav ul li a {
+    text-decoration: none;
+    color: rgb(8, 7, 7);
+    font-size: 1rem;
+    font-family: playwrite AU QLD, sans-serif;
+    font-weight: 800;
+}
+
+    #hed1{
+    font-family: playwrite AU QLD, sans-serif;
+
+    color: rgb(160, 121, 50);
+    text-align: center;
+    font-size: 30px;
+    padding-top: 3%;
+    
+    }
+    .card{
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        /* background-image: url(card1.webp);
+        background-position: top; */
+        
+        
+    }
+    
+    .card div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+height: 300px;
+        width: 250px;
+        /* background-color: #fff; */
+        border: 2px solid grey;
+        border-radius: 20px;
+}
+.card div img{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    
+}   
+#btn{
+    display: flex;
+     justify-content: center;
+    margin: 10px;
+     
+}
+   
+/* #second-btn{
+     margin: 40px 80px;
+  padding: 10px 30px;
+  border: 2px solid rgb(59, 20, 20);
+  border-radius: 50px;
+  background: transparent;
+  color: rgb(58, 21, 21);
+  font-size: 15px;
+  font-weight: 600;
+
+}
+#second-btn:hover{
+    background-color: rgb(58, 19, 19);
+    border: none;
+    color: beige;
+} */
+#obj{
+    font-family: playwrite AU QLD, sans-serif;
+
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90px;
+
+    /* transform: translate(-50%,-50%); */
+    font-size: 65px;
+   width: 100%;
+   text-align: center;
+}
+
+   img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+     position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 30px;
+   }
+   #all-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   }
+   #img1{
+    transform: translate(-50%,-50%) rotate(-8deg);
+
+   }
+   #img2{
+    transform: translate(-50%,-50%) rotate(-16deg);
+
+   }
+   #img3{
+    transform: translate(-50%,-50%) rotate(-24deg);
+
+   }
+   #img4{
+    transform: translate(-50%,-50%) rotate(-32deg);
+
+   }
+   #obj h5 {
+    position: absolute;
+    bottom: 1px;
+    left: 4%;
+   }
+
+   .footer-content{
+     
+    padding: 10px;
+    background-color: rgb(12, 9, 9);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.footer-content a{
+    text-decoration:none;
+    color: white;
+    gap: 20px;
+    padding: 15px;
+    font-size: 25px;
+    }
+    
+   /* footer{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: absolute;
+    
+    height: 40px;
+    bottom: 10px;
+    left: 10px;
+    
+    font-size: 15px;
+   } */
+
+/* #con2{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+}
+
+#con3{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+}  */
